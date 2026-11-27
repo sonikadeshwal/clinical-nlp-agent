@@ -1,0 +1,9 @@
+streamlit==1.40.0
+groq>=0.11.0
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+pandas>=2.0
+numpy>=1.24
+python-dateutil>=2.8
+pypdf>=4.0
+rouge-score>=0.1.2
